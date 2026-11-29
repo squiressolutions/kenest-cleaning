@@ -341,6 +341,22 @@ p { line-height: 1.7; }
   text-align: center;
 }
 
+.nav-cta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.nav-phone {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+.nav-phone:hover { color: var(--green); }
 .nav-cta .btn-primary {
   padding: 10px 20px;
   font-size: 14px;

@@ -24,6 +24,7 @@ const NAV_HTML = `
       <a href="/contact.html" class="nav-link" data-page="contact">Contact</a>
     </div>
     <div class="nav-cta">
+      <a href="tel:3143256533" class="nav-phone"><i class="fa-solid fa-phone"></i> (314) 325-6533</a>
       <a href="/quote.html" class="btn-primary">Get a Free Quote</a>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu">
@@ -106,7 +107,7 @@ const FOOTER_HTML = `
     <div class="container">
       <div class="footer-bottom-inner">
         <span class="footer-copyright">© 2026 Kenest Cleaning Co. LLC. All rights reserved.</span>
-        <span class="footer-badge">Licensed, Bonded &amp; Insured | St. Louis, MO</span>
+        <span class="footer-badge">St. Louis, MO</span>
       </div>
     </div>
   </div>
