@@ -48,7 +48,7 @@ app.post('/api/quote', async (req, res) => {
   const {
     name, email, phone, company,
     service, propertyType, sqft, address,
-    frequency, startDate, message
+    frequency, startDate, hasService, painPoint, message
   } = req.body
 
   if (!name || !email || !service) {
@@ -83,6 +83,14 @@ app.post('/api/quote', async (req, res) => {
           <tr><td style="padding:7px 0;border-bottom:1px solid #f1f3f5;color:#999;">Address / ZIP</td><td style="padding:7px 0;border-bottom:1px solid #f1f3f5;color:#222;">${address || 'Not provided'}</td></tr>
           <tr><td style="padding:7px 0;border-bottom:1px solid #f1f3f5;color:#999;">Frequency</td><td style="padding:7px 0;border-bottom:1px solid #f1f3f5;color:#222;">${frequency || 'Not specified'}</td></tr>
           <tr><td style="padding:7px 0;color:#999;">Preferred Start</td><td style="padding:7px 0;color:#222;">${startDate || 'Not specified'}</td></tr>
+        </table>
+      </div>
+
+      <div style="background:#fff;border-radius:8px;padding:20px;margin-bottom:14px;border:1px solid #e9ecef;">
+        <h2 style="font-size:11px;color:#3ab529;letter-spacing:2px;text-transform:uppercase;margin:0 0 14px;">Current Cleaning Situation</h2>
+        <table style="width:100%;border-collapse:collapse;font-size:14px;">
+          <tr><td style="padding:7px 0;border-bottom:1px solid #f1f3f5;color:#999;width:32%;">Has Cleaning Service?</td><td style="padding:7px 0;border-bottom:1px solid #f1f3f5;color:#222;font-weight:600;">${hasService || 'Not answered'}</td></tr>
+          <tr><td style="padding:7px 0;color:#999;vertical-align:top;">Biggest Pain Point</td><td style="padding:7px 0;color:#222;">${painPoint || 'Not provided'}</td></tr>
         </table>
       </div>
 
