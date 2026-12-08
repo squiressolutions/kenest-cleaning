@@ -8,7 +8,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const app  = express()
 const PORT = process.env.PORT || 3007
 
-const NOTIFY_EMAIL = process.env.NOTIFY_EMAIL      || 'kenestcleaning@gmail.com'
+const QUOTE_EMAIL  = process.env.QUOTE_EMAIL       || 'quotes@kenestcleaning.com'
+const NOTIFY_EMAIL = process.env.NOTIFY_EMAIL      || 'info@kenestcleaning.com'
 const GMAIL_USER   = process.env.GMAIL_USER        || 'kenestcleaning@gmail.com'
 const GMAIL_PASS   = process.env.GMAIL_APP_PASSWORD
 
@@ -111,7 +112,7 @@ app.post('/api/quote', async (req, res) => {
     const t = getTransporter()
     await t.sendMail({
       from:    `"KENEST Cleaning Co." <${GMAIL_USER}>`,
-      to:      NOTIFY_EMAIL,
+      to:      QUOTE_EMAIL,
       replyTo: email,
       subject: `New Quote Request: ${service} — ${name}`,
       html
@@ -340,7 +341,7 @@ function buildQuotePDF(d) {
     const footerY = 742
     doc.rect(50, footerY, W, 1).fill('#dde0e6')
     doc.font('Helvetica').fontSize(9).fillColor('#aaa')
-       .text('Kenest Cleaning Co.  ·  kenestcleaning@gmail.com  ·  (314) 325-6533  ·  St. Louis, MO',
+       .text('Kenest Cleaning Co.  ·  info@kenestcleaning.com  ·  (314) 325-6533  ·  St. Louis, MO',
              50, footerY + 8, { align: 'center', width: W })
 
     doc.end()
@@ -421,7 +422,7 @@ app.post('/api/calculator-quote', async (req, res) => {
         <span style="font-size:13px;font-weight:600;color:#1a2744;">${isPost ? '50% deposit upfront · Net 7 on balance' : (visits === '1' && freq === 'one-time' ? 'Collect same day' : 'Invoice on Net 15')}</span>
       </div>
 
-      <p style="text-align:center;color:#bbb;font-size:11px;margin-top:24px;">Kenest Cleaning Co. · kenestcleaning@gmail.com · (314) 325-6533</p>
+      <p style="text-align:center;color:#bbb;font-size:11px;margin-top:24px;">Kenest Cleaning Co. · info@kenestcleaning.com · (314) 325-6533</p>
     </div>
   `
 
@@ -444,7 +445,7 @@ app.post('/api/calculator-quote', async (req, res) => {
     const t = getTransporter()
     const mailOpts = {
       from:    `"Kenest Calculator" <${GMAIL_USER}>`,
-      to:      NOTIFY_EMAIL,
+      to:      QUOTE_EMAIL,
       subject: `Calculator Quote — ${client} · ${monthly}`,
       html,
     }

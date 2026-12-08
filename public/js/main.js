@@ -89,7 +89,7 @@ const FOOTER_HTML = `
           </div>
           <div class="footer-contact-line">
             <i class="fa-solid fa-envelope"></i>
-            <a href="mailto:kenestcleaning@gmail.com" class="footer-link">kenestcleaning@gmail.com</a>
+            <a href="mailto:info@kenestcleaning.com" class="footer-link">info@kenestcleaning.com</a>
           </div>
           <div class="footer-contact-line">
             <i class="fa-solid fa-clock"></i>
