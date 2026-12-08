@@ -83,11 +83,17 @@ p { line-height: 1.7; }
 
 /* Green accent — no italic, clean bold */
 .hero-title em,
-.cta-banner h2 em,
 .page-hero-title em {
   font-style: normal;
   font-weight: 800;
   color: var(--green);
+}
+
+/* CTA banner is already green — accent in white */
+.cta-banner h2 em {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--white);
 }
 
 /* ── Layout ──────────────────────────────────────────────────────────────── */
