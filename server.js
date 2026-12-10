@@ -29,6 +29,7 @@ app.get('/api/debug-email', async (req, res) => {
   const status = {
     GMAIL_USER: GMAIL_USER,
     NOTIFY_EMAIL: NOTIFY_EMAIL,
+    QUOTE_EMAIL: QUOTE_EMAIL,
     GMAIL_PASS_SET: !!GMAIL_PASS,
     GMAIL_PASS_LENGTH: GMAIL_PASS ? GMAIL_PASS.length : 0,
   }
