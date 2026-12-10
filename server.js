@@ -8,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const app  = express()
 const PORT = process.env.PORT || 3007
 
-const QUOTE_EMAIL  = process.env.QUOTE_EMAIL       || 'quotes@kenestcleaning.com'
+const QUOTE_EMAIL  = process.env.QUOTE_EMAIL       || 'info@kenestcleaning.com'
 const NOTIFY_EMAIL = process.env.NOTIFY_EMAIL      || 'info@kenestcleaning.com'
 const GMAIL_USER   = process.env.GMAIL_USER        || 'kenestcleaning@gmail.com'
 const GMAIL_PASS   = process.env.GMAIL_APP_PASSWORD
